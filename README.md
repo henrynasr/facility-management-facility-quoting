@@ -56,6 +56,19 @@ The manager (and only the manager) sees a Dashboard page on the website, refresh
 
 Any two periods can be compared on the same page (this month against last month, this year against last year). Hovering on any bar or line shows its number. The page downloads as a PDF or as an Excel file with one row per quote and one row per email (never the email's text).
 
+## The manager's settings
+
+The manager (and only the manager) also has a Settings page, so the numbers and wording that run the system can be changed without a developer. Six sections, each with its own Save button; nothing is saved until the manager presses Save:
+
+- **Margins:** the lowest, target and highest margin, and when a quote's hours are flagged as too far from the standard time.
+- **Working hours:** working days, opening and closing time, time zone, and the company's public holidays. The same hours are sent to the email triage system, so both systems agree. Holidays do not count as working time in the Dashboard's speed numbers.
+- **Emails and wording:** the company name, the emails sent to technicians, account managers and clients, the confirmation pop-ups, and the reasons offered when a client refuses. Each text shows which {words} the system may fill in and a preview.
+- **Clean-up and links:** how long links, quotes, photos and PDFs are kept or valid.
+- **Staff:** add a person, change a name, role or team, switch someone off. Nobody is deleted, and there is always at least one manager.
+- **Trades and rates:** the hourly labour rate and the transport fee of each trade.
+
+The database checks every value before it is saved (for example the lowest margin can never be above the highest). Every change is written to a history with who changed it, when, and the old and new value, and any value change can be restored in one click. Quotes already made keep their prices; new quotes use the new settings.
+
 ## Built for the real world
 
 - **Prices are never invented.** Every price comes from the company's price list; the price list, job templates and margin rules live in the database, not in the workflows.
@@ -68,7 +81,7 @@ Any two periods can be compared on the same page (this month against last month,
 
 ## How it is built
 
-- 13 n8n workflows: 2 for the technician's link and form; 10 behind the website (quote list, new job, quote page, validate, send, client answer, drop a new version, delete, blank quote, dashboard); 1 nightly clean-up of photos and PDFs.
+- 15 n8n workflows: 2 for the technician's link and form; 12 behind the website (quote list, new job, quote page, validate, send, client answer, drop a new version, delete, blank quote, dashboard, settings read, settings save); 1 nightly clean-up of photos and PDFs.
 - A Supabase (Postgres) database holding jobs, technicians' answers, photos, quotes, every version and every client answer. All pricing and dashboard maths run in the database, never in the workflows.
 - Two web pages hosted on Cloudflare: the technician's form and the account managers' website, which also makes the PDF.
 
