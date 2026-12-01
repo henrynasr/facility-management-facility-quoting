@@ -52,8 +52,9 @@ The manager (and only the manager) sees a Dashboard page on the website, refresh
 - **Renegotiated quotes** and the average discount given.
 - **Per account manager and per job type.**
 - **Speed** in working hours (Monday-Friday, 08:00-18:00), nights and weekends left out.
+- **Emails** received in the company's shared mailbox: emails per day, the share of noise (newsletters, spam...), and how many each team received at each urgency. These numbers come from the company's [email triage system](https://github.com/henrynasr/facility-management-email-triage).
 
-Any two periods can be compared on the same page (this month against last month, this year against last year). Hovering on any bar or line shows its number. The page downloads as a PDF or as an Excel file with one row per quote. A section on the shared mailbox's emails is being added.
+Any two periods can be compared on the same page (this month against last month, this year against last year). Hovering on any bar or line shows its number. The page downloads as a PDF or as an Excel file with one row per quote and one row per email (never the email's text).
 
 ## Built for the real world
 
