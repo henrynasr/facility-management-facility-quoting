@@ -8,6 +8,8 @@ Case study built for a fictional company, live since November 2026, tested end t
 
 ## The problem
 
+**About 450 hours gained per month.**
+
 The company writes about 300 quotes a month. Technicians' site reports arrive late and incomplete, so the account manager calls them back. The same job gets a different price depending on who writes the quote. Margins slipped twice in a year without anyone noticing in time. Old quotes cannot be searched, so nobody can say which jobs are won or lost, or why.
 
 ## What it does
