@@ -66,7 +66,13 @@ Parts, labour (hours x technicians x hourly rate) and transport come from the co
 
 ### 4. The account manager checks and sends it
 
-They receive a "Quote ready" email, open the quote on the website, adjust lines from the price list and validate. A margin outside 25-35%, or a total above the client's NTE, opens a confirmation first: a team member is asked whether they contacted the manager, and their answer is recorded with their name and the time. The client then receives the quote as a PDF from the company's shared mailbox.
+They receive a "Quote ready" email and open the quote on the website. The technician's answers sit beside the quote. They edit the steps the client will read and adjust the lines (cost and margin are for staff only), watching the total and margin change.
+
+![An open quote: the work steps, the lines with cost and margin, the technician's assessment, and the total with the Validate button](screenshots/quote-open.png)
+
+Then they validate. A margin outside 25-35%, or a total above the client's NTE, opens a confirmation first: a team member is asked whether they contacted the manager, and their answer is recorded with their name and the time. The client then receives the quote as a PDF from the company's shared mailbox. The PDF shows prices only, never costs or margins. A sent quote can no longer be changed; if the client negotiates, a new version is made.
+
+![A sent quote: the PDF the client received, waiting for their answer, with the button to make a new version](screenshots/quote-sent.png)
 
 ### 5. Every quote stays in view
 
